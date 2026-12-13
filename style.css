@@ -144,3 +144,15 @@ footer small { display: block; font-size: 12px; line-height: 1.5; margin-top: 8p
 
 .card .cover { width: 76px; overflow: hidden; overflow-wrap: anywhere; hyphens: auto; }
 .card img { width: 76px; min-width: 76px; }
+
+footer small a { color: var(--text); }
+
+/* Privacy page */
+.policy { text-align: left; }
+.policy h1 { font-family: "Archivo Black", Impact, sans-serif; text-transform: uppercase; font-size: 24px; line-height: 1.2; margin: 26px 0 6px; }
+.policy h2 { font-size: 18px; margin: 26px 0 6px; }
+.policy p { margin: 0 0 12px; }
+.policy .date { color: var(--muted); font-size: 14px; }
+.policy a { color: #fff; }
+.policy code { font-size: 15px; }
+.back { display: inline-block; margin-top: 18px; color: var(--muted); }
