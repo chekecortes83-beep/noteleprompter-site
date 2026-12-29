@@ -12,6 +12,9 @@ const SECTIONS = [
   { id: "witness",  icon: "🎙️", tone: "blue",
     title: "From the witness table",
     sub: "Books by and about the people in our clips" },
+  { id: "flag",     icon: "🇺🇸", tone: "red",
+    title: "Fly it right",
+    sub: "The flag from our Flag Code video" },
   { id: "record",   icon: "📜", tone: "red",
     title: "Know the record",
     sub: "The Constitution, the founders, how Congress works" },
@@ -142,6 +145,14 @@ const PRODUCTS = [
   "by": "Marco Rubio",
   "why": "Rubio read <b>Kushner's own quote</b> back to him",
   "url": "https://www.amazon.com/dp/0063296977?tag=noteleprompter-20"
+ },
+ {
+  "section": "flag",
+  "name": "Annin American Flag, 3x5 ft",
+  "img": "assets/covers/anninflag.jpg",
+  "by": "Outdoor nylon, sewn stripes",
+  "why": "Embroidered stars and brass rings, <b>made in the USA</b>",
+  "url": "https://www.amazon.com/dp/B000FA6BLC?tag=noteleprompter-20"
  },
  {
   "section": "record",
